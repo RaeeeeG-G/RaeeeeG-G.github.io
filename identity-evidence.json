@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "reference_lock_version": "v1",
+  "source_strategy_locked": true,
+  "review_scope": "all_sections",
+  "viewports": {
+    "desktop": {
+      "width": 1672,
+      "height": 941
+    },
+    "ultrawide": {
+      "width": 2200,
+      "height": 1200
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "fidelity_ledger": "docs/fidelity-ledger.md",
+  "fresh_review": "docs/fresh-review.md",
+  "fresh_review_mode": "self-blind",
+  "final_status": "not verified",
+  "sections": [
+    {
+      "id": "hero",
+      "reference": {
+        "path": "references/locked/v1/01-首屏.png",
+        "sha256": "2c1a81ceb9b0e24c225181068ea49d55c09f0e6996447459e342f6572fca77b1"
+      },
+      "render_contract": "docs/restoration-plan.md",
+      "topology": {
+        "kind": "section-specific",
+        "shared_with": [],
+        "reason": "左大字右图、页眉、下一节预露与参考一致。用户半身照替换楼梯图，首屏文案与已确认内容一致。"
+      },
+      "captures": {
+        "desktop": "qa/desktop/home.png",
+        "ultrawide": "qa/ultrawide/home.png",
+        "mobile": "qa/mobile/home.png"
+      },
+      "gates": {
+        "responsive": "pass",
+        "reference_fidelity": "not verified"
+      },
+      "status": "not verified"
+    },
+    {
+      "id": "about",
+      "reference": {
+        "path": "references/locked/v1/02-关于我.png",
+        "sha256": "7e934d17e78ca5120db671107acd3cf66eb6a8ae59459c58e3853203d1655e49"
+      },
+      "render_contract": "docs/restoration-plan.md",
+      "topology": {
+        "kind": "section-specific",
+        "shared_with": [],
+        "reason": "桌面左图右文，窄屏上下排。用户工作照替换建筑图，裁切公司水印。"
+      },
+      "captures": {
+        "desktop": "qa/desktop/about.png",
+        "ultrawide": "qa/ultrawide/about.png",
+        "mobile": "qa/mobile/about.png"
+      },
+      "gates": {
+        "responsive": "pass",
+        "reference_fidelity": "not verified"
+      },
+      "status": "not verified"
+    },
+    {
+      "id": "experience",
+      "reference": {
+        "path": "references/locked/v1/03-我做过的事.png",
+        "sha256": "da62905299fcf32265be32b6cd791dfda5f9306f978bb370cb7c7a81f9cbe27b"
+      },
+      "render_contract": "docs/restoration-plan.md",
+      "topology": {
+        "kind": "section-specific",
+        "shared_with": [],
+        "reason": "保留日期和岗位两列、细分隔线。完整岗位说明增加纵向长度，窄屏改为单列。"
+      },
+      "captures": {
+        "desktop": "qa/desktop/experience.png",
+        "ultrawide": "qa/ultrawide/experience.png",
+        "mobile": "qa/mobile/experience.png"
+      },
+      "gates": {
+        "responsive": "pass",
+        "reference_fidelity": "not verified"
+      },
+      "status": "not verified"
+    },
+    {
+      "id": "work",
+      "reference": {
+        "path": "references/locked/v1/04-代表作品.png",
+        "sha256": "ee8965c34438df7fc1eaaf6a7cd8ea321d0b704f6208171ddea2da22ba7cab16"
+      },
+      "render_contract": "docs/restoration-plan.md",
+      "topology": {
+        "kind": "section-specific",
+        "shared_with": [],
+        "reason": "保留深蓝标题块、右图及下方三项。两张脱敏作品截图替换玻璃配图，正文由用户补充。"
+      },
+      "captures": {
+        "desktop": "qa/desktop/work.png",
+        "ultrawide": "qa/ultrawide/work.png",
+        "mobile": "qa/mobile/work.png"
+      },
+      "gates": {
+        "responsive": "pass",
+        "reference_fidelity": "not verified"
+      },
+      "status": "not verified"
+    },
+    {
+      "id": "contact",
+      "reference": {
+        "path": "references/locked/v1/05-联系方式.png",
+        "sha256": "b25fcf7e379f092e91e1831b29f269ee5a512884ac2a372f5cb47c0bf319e00d"
+      },
+      "render_contract": "docs/restoration-plan.md",
+      "topology": {
+        "kind": "section-specific",
+        "shared_with": [],
+        "reason": "保留左侧标题、邮箱和页脚，右侧光影以 CSS 几何实现。"
+      },
+      "captures": {
+        "desktop": "qa/desktop/contact.png",
+        "ultrawide": "qa/ultrawide/contact.png",
+        "mobile": "qa/mobile/contact.png"
+      },
+      "gates": {
+        "responsive": "pass",
+        "reference_fidelity": "not verified"
+      },
+      "status": "not verified"
+    }
+  ]
+}
